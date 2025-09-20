@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "ciudad": "Barranquilla",
+    "nombre": "Nombre: Macarol",
+    "categoria": "Casa",
+    "precio_actual": "Precio actual: S/2000 ",
+    "precio_anterior": "Precio anterior: S/3000",
+    "area": "Area: 80m²",
+    "habitaciones": "Habitaciones: 2",
+    "baños": "Baños: 2",
+    "parqueaderos": "Parqueaderos: 2",
+    "imagen": "imagenes/1.jpg",
+    "latitud": "Latitud: 10.9639",
+    "longitud": "Longitud: -74.7964"
+  },
+  {
+    "id": 2,
+    "ciudad": "Bogotá",
+    "nombre": "Nombre: Perla ",
+    "categoria": "Casa",
+    "precio_actual": "Precio actual: S/1500 ",
+    "precio_anterior": "Precio anterior: S/3000 ",
+    "area": "Area: 58m²",
+    "habitaciones": "Habitaciones: 4",
+    "baños": "Baños: 5",
+    "parqueaderos": "Parqueaderos: 3",
+    "imagen": "imagenes/2.jpg",
+    "latitud": "Latitud: 10.9639",
+    "longitud": "Longitud: -74.7964"
+  },
+  {
+    "id": 3,
+    "ciudad": "Jamundí",
+    "nombre": "Nombre: Sentry",
+    "categoria": "Casa",
+    "precio_actual": "Precio actual: S/2000 ",
+    "precio_anterior": "Precio anterior: S/3000",
+    "area": "Area: 100m²",
+    "habitaciones": "Habitaciones: 2",
+    "baños": "Baños: 2",
+    "parqueaderos": "Parqueaderos: 1",
+    "imagen": "imagenes/3.jpg",
+    "latitud": "Latitud: 10.9639",
+    "longitud": "Longitud: -74.7964"
+  },
+  {
+    "id": 4,
+    "ciudad": "Rionegro",
+    "nombre": "Nombre: Kofire",
+    "categoria": "Casa",
+    "precio_actual": "Precio actual: S/1500",
+    "precio_anterior": "Precio anterior: S/3000 ",
+    "area": "Area: 54m²",
+    "habitaciones": "Habitaciones: 6",
+    "baños": "Baños: 6",
+    "parqueaderos": "Parqueaderos: 4",
+    "imagen": "imagenes/4.jpg",
+    "latitud": "Latitud: 10.9639",
+    "longitud": "Longitud: -74.7964"
+  }
+]

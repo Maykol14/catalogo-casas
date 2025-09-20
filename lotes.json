@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "ciudad": "Lima",
+    "nombre": "Nombre: Cicla",
+    "categoria": "Lote",
+    "precio_actual": "Precio actual: 200 ",
+    "precio_anterior": "Precio anterior: 300",
+    "area": "Area: 80m²",
+    "habitaciones": "Habitaciones: 2",
+    "baños": "Baños: 2",
+    "parqueaderos": "Parqueaderos: 2",
+    "imagen": "imagenes/5.jpg",
+    "latitud": "Latitud: 10.9639",
+    "longitud": "Longitud: -74.7964"
+  },
+  {
+    "id": 2,
+    "ciudad": "Ayacucho",
+    "nombre": "Nombre: IceGold",
+    "categoria": "Lote",
+    "precio_actual": "Precio actual: 200 ",
+    "precio_anterior": "Precio anterior: 300 ",
+    "area": "Area: 58m²",
+    "habitaciones": "Habitaciones: 2",
+    "baños": "Baños: 2",
+    "parqueaderos": "Parqueaderos: 2",
+    "imagen": "imagenes/6.jpg",
+    "latitud": "Latitud: 10.9639",
+    "longitud": "Longitud: -74.7964"
+  },
+  {
+    "id": 3,
+    "ciudad": "Cajamarca",
+    "nombre": "Nombre: FourHome",
+    "categoria": "Lote",
+    "precio_actual": "Precio actual: 200 ",
+    "precio_anterior": "Precio anterior: 300",
+    "area": "Area: 100m²",
+    "habitaciones": "Habitaciones: 2",
+    "baños": "Baños: 2",
+    "parqueaderos": "Parqueaderos: 2",
+    "imagen": "imagenes/7.jpg",
+    "latitud": "Latitud: 10.9639",
+    "longitud": "Longitud: -74.7964"
+  },
+  {
+    "id": 4,
+    "ciudad": "Chincha",
+    "nombre": "Nombre: Bluespeed",
+    "categoria": "Lote",
+    "precio_actual": "Precio actual: 200",
+    "precio_anterior": "Precio anterior: 300 ",
+    "area": "Area: 54m²",
+    "habitaciones": "Habitaciones: 2",
+    "baños": "Baños: 2",
+    "parqueaderos": "Parqueaderos: 2",
+    "imagen": "imagenes/8.jpg",
+    "latitud": "Latitud: 10.9639",
+    "longitud": "Longitud: -74.7964"
+  }
+]
